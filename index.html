@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUMMIT — The Timeless Edition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="stage"></canvas>
+
+  <!-- loading veil -->
+  <div id="veil">
+    <span>SUMMIT</span>
+  </div>
+
+  <!-- persistent chrome -->
+  <header class="chrome-top">
+    <div class="mark">SUMMIT<span>/ Five</span></div>
+    <nav class="menu-toggle" aria-hidden="true">
+      <span></span><span></span>
+    </nav>
+  </header>
+
+  <nav class="dots" aria-hidden="true">
+    <button class="dot active" data-i="0"><i></i><em>Summit</em></button>
+    <button class="dot" data-i="1"><i></i><em>Contours</em></button>
+    <button class="dot" data-i="2"><i></i><em>Bracelet</em></button>
+    <button class="dot" data-i="3"><i></i><em>Material</em></button>
+    <button class="dot" data-i="4"><i></i><em>Configure</em></button>
+  </nav>
+
+  <div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+
+  <main>
+    <section class="panel" id="s0">
+      <p class="eyebrow">Ref. FS‑60 &nbsp;·&nbsp; Automatic</p>
+      <h1 class="display">Summit<br>Watch</h1>
+      <p class="lede">A quiet piece of engineering, assembled by hand<br>and worn for a lifetime.</p>
+      <div class="scroll-hint"><span></span>Scroll</div>
+    </section>
+
+    <section class="panel align-left" id="s1">
+      <p class="eyebrow">01 — Case</p>
+      <h2 class="display">Elegant<br>Contours</h2>
+      <p class="lede">The subtle curves and tapered edges highlight the<br>craftsmanship and create a refined visual depth.</p>
+    </section>
+
+    <section class="panel align-right" id="s2">
+      <p class="eyebrow">02 — Bracelet</p>
+      <h2 class="display">Woven<br>in Steel</h2>
+      <p class="lede">Crafted from polished links, the bracelet conforms<br>to the wrist while keeping every facet sharp.</p>
+    </section>
+
+    <section class="panel align-left" id="s3">
+      <p class="eyebrow">03 — Finish</p>
+      <h2 class="display">Choose your<br>material</h2>
+      <p class="lede">Three finishes, one silhouette. Tap a swatch to see<br>the case and bracelet change in real time.</p>
+      <div class="swatches">
+        <button class="swatch active" data-mat="steel">
+          <i style="background:linear-gradient(135deg,#eef0f2,#9096a0)"></i>Silver Steel
+        </button>
+        <button class="swatch" data-mat="onyx">
+          <i style="background:linear-gradient(135deg,#4a4a4d,#111113)"></i>Onyx Black
+        </button>
+        <button class="swatch" data-mat="gold">
+          <i style="background:linear-gradient(135deg,#f2d489,#a9812f)"></i>Warm Gold
+        </button>
+      </div>
+    </section>
+
+    <section class="panel align-center" id="s4">
+      <p class="eyebrow">04 — Own it</p>
+      <h2 class="display">Form<br>Five</h2>
+      <p class="lede">Designed in‑house, finished by hand, numbered on the caseback.<br>Every Summit is one of five hundred.</p>
+      <a class="cta" href="#s0">Configure yours →</a>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
